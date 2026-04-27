@@ -1,0 +1,1552 @@
+{
+  "resources": [
+    {
+      "id": "steal_the_sky__loil_",
+      "name": "Steal the Sky",
+      "path": "resources/spell_steal_the_sky_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_perfect_weaponry__loil_",
+      "name": "Perfect Weaponry",
+      "path": "resources/feat_perfect_weaponry_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "xyloshi__loil_",
+      "name": "Xyloshi",
+      "path": "resources/heritage_xyloshi_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "venom_resistant__loil_",
+      "name": "Venom-Resistant",
+      "path": "resources/heritage_venom_resistant_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "fleshforged_dreadnought__loil_",
+      "name": "Fleshforged Dreadnought",
+      "path": "resources/monster_fleshforged_dreadnought_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_glamour__loil_",
+      "name": "Glamour",
+      "path": "resources/feat_glamour_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "untwisting_iron_augmentation__loil_",
+      "name": "Untwisting Iron Augmentation",
+      "path": "resources/spell_untwisting_iron_augmentation_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_climbing_tail__loil_",
+      "name": "Climbing Tail",
+      "path": "resources/feat_climbing_tail_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vulture_s_wing__loil_",
+      "name": "Vulture's Wing",
+      "path": "resources/item_vulture_s_wing_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.042133+00:00"
+    },
+    {
+      "id": "feat_lesser_enhance_venom__loil_",
+      "name": "Lesser Enhance Venom",
+      "path": "resources/feat_lesser_enhance_venom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_well_of_potential__loil_",
+      "name": "Well of Potential",
+      "path": "resources/feat_well_of_potential_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kashrishi_evaluator__loil_",
+      "name": "Kashrishi Evaluator",
+      "path": "resources/monster_kashrishi_evaluator_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_nagaji_spell_expertise__loil_",
+      "name": "Nagaji Spell Expertise",
+      "path": "resources/feat_nagaji_spell_expertise_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "oxygen_ooze__loil_",
+      "name": "Oxygen Ooze",
+      "path": "resources/item_oxygen_ooze_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.037788+00:00"
+    },
+    {
+      "id": "feat_transposable_compliance__loil_",
+      "name": "Transposable Compliance",
+      "path": "resources/feat_transposable_compliance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_swift_application__loil_",
+      "name": "Swift Application",
+      "path": "resources/feat_swift_application_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_skin_split__loil_",
+      "name": "Skin Split",
+      "path": "resources/feat_skin_split_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_unsullied_blood__loil_",
+      "name": "Major Unsullied Blood",
+      "path": "resources/item_major_unsullied_blood_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.041278+00:00"
+    },
+    {
+      "id": "feat_serpentine_swimmer__loil_",
+      "name": "Serpentine Swimmer",
+      "path": "resources/feat_serpentine_swimmer_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ragdya_s_dance__loil_",
+      "name": "Ragdya's Dance",
+      "path": "resources/feat_ragdya_s_dance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "old_blood_vishkanya__loil_",
+      "name": "Old-Blood Vishkanya",
+      "path": "resources/heritage_old_blood_vishkanya_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "doctrine_of_blissful_eternity__loil_",
+      "name": "Doctrine of Blissful Eternity",
+      "path": "resources/item_doctrine_of_blissful_eternity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.033871+00:00"
+    },
+    {
+      "id": "unbreaking_wave_containment__loil_",
+      "name": "Unbreaking Wave Containment",
+      "path": "resources/spell_unbreaking_wave_containment_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_ancient_memories__loil_",
+      "name": "Ancient Memories",
+      "path": "resources/feat_ancient_memories_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cube_of_nex__loil_",
+      "name": "Cube of Nex",
+      "path": "resources/item_cube_of_nex_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.033135+00:00"
+    },
+    {
+      "id": "feat_perfume_cloud__loil_",
+      "name": "Perfume Cloud",
+      "path": "resources/feat_perfume_cloud_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sky_and_heaven_stance__loil_",
+      "name": "Sky and Heaven Stance",
+      "path": "resources/feat_sky_and_heaven_stance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_planar_sidestep__loil_",
+      "name": "Planar Sidestep",
+      "path": "resources/feat_planar_sidestep_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cataphract_fleshwarp__loil_",
+      "name": "Cataphract Fleshwarp",
+      "path": "resources/heritage_cataphract_fleshwarp_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "quantium_golem__loil_",
+      "name": "Quantium Golem",
+      "path": "resources/monster_quantium_golem_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_prismatic_scales__loil_",
+      "name": "Prismatic Scales",
+      "path": "resources/feat_prismatic_scales_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_jalmeri_rakshasa_magic__loil_",
+      "name": "Jalmeri Rakshasa Magic",
+      "path": "resources/feat_jalmeri_rakshasa_magic_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vanara_weapon_trickery__loil_",
+      "name": "Vanara Weapon Trickery",
+      "path": "resources/feat_vanara_weapon_trickery_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vineshvakhi__loil_",
+      "name": "Vineshvakhi",
+      "path": "resources/deity_vineshvakhi_loil.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lahkgyan_vanara__loil_",
+      "name": "Lahkgyan Vanara",
+      "path": "resources/heritage_lahkgyan_vanara_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_crystal_luminescence__loil_",
+      "name": "Crystal Luminescence",
+      "path": "resources/feat_crystal_luminescence_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_dominion_aura__loil_",
+      "name": "Dominion Aura",
+      "path": "resources/feat_dominion_aura_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_legendary_size__loil_",
+      "name": "Legendary Size",
+      "path": "resources/feat_legendary_size_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_faultspawn__loil_",
+      "name": "Faultspawn",
+      "path": "resources/feat_faultspawn_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sacred_nagaji__loil_",
+      "name": "Sacred Nagaji",
+      "path": "resources/heritage_sacred_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "bottled_screams__loil_",
+      "name": "Bottled Screams",
+      "path": "resources/item_bottled_screams_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.031411+00:00"
+    },
+    {
+      "id": "feat_consolidated_overlay_panopticon__loil_",
+      "name": "Consolidated Overlay Panopticon",
+      "path": "resources/feat_consolidated_overlay_panopticon_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ragdyan_vanara__loil_",
+      "name": "Ragdyan Vanara",
+      "path": "resources/heritage_ragdyan_vanara_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_vishkanya_weapon_arts__loil_",
+      "name": "Vishkanya Weapon Arts",
+      "path": "resources/feat_vishkanya_weapon_arts_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hidden_thorn__loil_",
+      "name": "Hidden Thorn",
+      "path": "resources/feat_hidden_thorn_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_goo_grenade__loil_",
+      "name": "Major Goo Grenade",
+      "path": "resources/item_major_goo_grenade_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.035602+00:00"
+    },
+    {
+      "id": "chakri__loil_",
+      "name": "Chakri",
+      "path": "resources/weapon_chakri_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_fighting_horn__loil_",
+      "name": "Fighting Horn",
+      "path": "resources/feat_fighting_horn_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_goo_grenade__loil_",
+      "name": "Lesser Goo Grenade",
+      "path": "resources/item_lesser_goo_grenade_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.034351+00:00"
+    },
+    {
+      "id": "unbreaking_wave_barrier__loil_",
+      "name": "Unbreaking Wave Barrier",
+      "path": "resources/spell_unbreaking_wave_barrier_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_darting_monkey__loil_",
+      "name": "Darting Monkey",
+      "path": "resources/feat_darting_monkey_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_speaking_sky__loil_",
+      "name": "Speaking Sky",
+      "path": "resources/feat_speaking_sky_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_emotional_partitions__loil_",
+      "name": "Emotional Partitions",
+      "path": "resources/feat_emotional_partitions_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tyrant_s_writs__loil_",
+      "name": "Tyrant's Writs",
+      "path": "resources/item_tyrant_s_writs_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.040143+00:00"
+    },
+    {
+      "id": "feat_breath_of_calamity__loil_",
+      "name": "Breath of Calamity",
+      "path": "resources/feat_breath_of_calamity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_canopy_sight__loil_",
+      "name": "Canopy Sight",
+      "path": "resources/feat_canopy_sight_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "skinskitter__loil_",
+      "name": "Skinskitter",
+      "path": "resources/monster_skinskitter_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_steal_the_sky__loil_",
+      "name": "Steal the Sky",
+      "path": "resources/feat_steal_the_sky_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "visap__loil_",
+      "name": "Visap",
+      "path": "resources/weapon_visap_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_ghoran_weapon_expertise__loil_",
+      "name": "Ghoran Weapon Expertise",
+      "path": "resources/feat_ghoran_weapon_expertise_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_solar_rejuvenation__loil_",
+      "name": "Solar Rejuvenation",
+      "path": "resources/feat_solar_rejuvenation_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_look_but_don_t_touch__loil_",
+      "name": "Look but Don't Touch",
+      "path": "resources/feat_look_but_don_t_touch_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ancient_ash__loil_",
+      "name": "Ancient Ash",
+      "path": "resources/heritage_ancient_ash_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "greater_unsullied_blood__loil_",
+      "name": "Greater Unsullied Blood",
+      "path": "resources/item_greater_unsullied_blood_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.040988+00:00"
+    },
+    {
+      "id": "cursed_king__loil_",
+      "name": "Cursed King",
+      "path": "resources/monster_cursed_king_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_asura_magic__loil_",
+      "name": "Asura Magic",
+      "path": "resources/feat_asura_magic_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hooded_nagaji__loil_",
+      "name": "Hooded Nagaji",
+      "path": "resources/heritage_hooded_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "carrion_cask__loil_",
+      "name": "Carrion Cask",
+      "path": "resources/item_carrion_cask_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.031686+00:00"
+    },
+    {
+      "id": "feat_masquerade_of_seasons_stance__loil_",
+      "name": "Masquerade of Seasons Stance",
+      "path": "resources/feat_masquerade_of_seasons_stance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "grave_token__loil_",
+      "name": "Grave Token",
+      "path": "resources/item_grave_token_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.036352+00:00"
+    },
+    {
+      "id": "summon_healing_servitor__loil_",
+      "name": "Summon Healing Servitor",
+      "path": "resources/spell_summon_healing_servitor_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "open_mind__loil_",
+      "name": "Open Mind",
+      "path": "resources/item_open_mind_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.037578+00:00"
+    },
+    {
+      "id": "feat_greenwatcher__loil_",
+      "name": "Greenwatcher",
+      "path": "resources/feat_greenwatcher_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_tree_s_ward__loil_",
+      "name": "Tree's Ward",
+      "path": "resources/feat_tree_s_ward_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_envenom_strike__loil_",
+      "name": "Envenom Strike",
+      "path": "resources/feat_envenom_strike_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_cube_of_nex__loil_",
+      "name": "Lesser Cube of Nex",
+      "path": "resources/item_lesser_cube_of_nex_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.036784+00:00"
+    },
+    {
+      "id": "kalis__loil_",
+      "name": "Kalis",
+      "path": "resources/weapon_kalis_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_vishkanya_weapon_expertise__loil_",
+      "name": "Vishkanya Weapon Expertise",
+      "path": "resources/feat_vishkanya_weapon_expertise_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_monkey_spirits__loil_",
+      "name": "Monkey Spirits",
+      "path": "resources/feat_monkey_spirits_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vanara_weapon_familiarity__loil_",
+      "name": "Vanara Weapon Familiarity",
+      "path": "resources/feat_vanara_weapon_familiarity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shieldmarshal_dedication__loil_",
+      "name": "Shieldmarshal Dedication",
+      "path": "resources/feat_shieldmarshal_dedication_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_silent_stone__loil_",
+      "name": "Silent Stone",
+      "path": "resources/feat_silent_stone_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "enchanting_lily__loil_",
+      "name": "Enchanting Lily",
+      "path": "resources/heritage_enchanting_lily_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_heaven_s_thunder__loil_",
+      "name": "Heaven's Thunder",
+      "path": "resources/feat_heaven_s_thunder_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_triggerbrand_blitz__loil_",
+      "name": "Triggerbrand Blitz",
+      "path": "resources/feat_triggerbrand_blitz_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unfolding_wind_blitz__loil_",
+      "name": "Unfolding Wind Blitz",
+      "path": "resources/spell_unfolding_wind_blitz_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_eternal_memories__loil_",
+      "name": "Eternal Memories",
+      "path": "resources/feat_eternal_memories_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "palanquin_of_night__loil_",
+      "name": "Palanquin of Night",
+      "path": "resources/item_palanquin_of_night_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.038339+00:00"
+    },
+    {
+      "id": "thoughtwhip_claw__loil_",
+      "name": "Thoughtwhip Claw",
+      "path": "resources/item_thoughtwhip_claw_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.039470+00:00"
+    },
+    {
+      "id": "feat_kashrishi_revivification__loil_",
+      "name": "Kashrishi Revivification",
+      "path": "resources/feat_kashrishi_revivification_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_telekinetic_slip__loil_",
+      "name": "Telekinetic Slip",
+      "path": "resources/feat_telekinetic_slip_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "elusive_vishkanya__loil_",
+      "name": "Elusive Vishkanya",
+      "path": "resources/heritage_elusive_vishkanya_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_cannibalize_magic__loil_",
+      "name": "Cannibalize Magic",
+      "path": "resources/feat_cannibalize_magic_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cold_minded__loil_",
+      "name": "Cold Minded",
+      "path": "resources/feat_cold_minded_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_restoring_blood__loil_",
+      "name": "Restoring Blood",
+      "path": "resources/feat_restoring_blood_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vanara__loil_",
+      "name": "Vanara",
+      "path": "resources/ancestry_vanara_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_empathic_calm__loil_",
+      "name": "Empathic Calm",
+      "path": "resources/feat_empathic_calm_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_drain_emotion__loil_",
+      "name": "Drain Emotion",
+      "path": "resources/feat_drain_emotion_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_unsullied_blood__loil_",
+      "name": "Lesser Unsullied Blood",
+      "path": "resources/item_lesser_unsullied_blood_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.040423+00:00"
+    },
+    {
+      "id": "feat_miraculous_repair__loil_",
+      "name": "Miraculous Repair",
+      "path": "resources/feat_miraculous_repair_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_embodied_dragoon_subjectivity__loil_",
+      "name": "Embodied Dragoon Subjectivity",
+      "path": "resources/feat_embodied_dragoon_subjectivity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_skillful_climber__loil_",
+      "name": "Skillful Climber",
+      "path": "resources/feat_skillful_climber_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vanara_weapon_expertise__loil_",
+      "name": "Vanara Weapon Expertise",
+      "path": "resources/feat_vanara_weapon_expertise_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_community_knowledge__loil_",
+      "name": "Community Knowledge",
+      "path": "resources/feat_community_knowledge_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spellscar_fext__loil_",
+      "name": "Spellscar Fext",
+      "path": "resources/monster_spellscar_fext_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "talwar__loil_",
+      "name": "Talwar",
+      "path": "resources/weapon_talwar_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_social_camouflage__loil_",
+      "name": "Social Camouflage",
+      "path": "resources/feat_social_camouflage_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "untwisting_iron_roots__loil_",
+      "name": "Untwisting Iron Roots",
+      "path": "resources/spell_untwisting_iron_roots_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_jungle_runner__loil_",
+      "name": "Jungle Runner",
+      "path": "resources/feat_jungle_runner_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_scuttle_up__loil_",
+      "name": "Scuttle Up",
+      "path": "resources/feat_scuttle_up_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gada__loil_",
+      "name": "Gada",
+      "path": "resources/weapon_gada_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_murderous_thorns__loil_",
+      "name": "Murderous Thorns",
+      "path": "resources/feat_murderous_thorns_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_eldritch_calm__loil_",
+      "name": "Eldritch Calm",
+      "path": "resources/feat_eldritch_calm_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vanara_battle_clarity__loil_",
+      "name": "Vanara Battle Clarity",
+      "path": "resources/feat_vanara_battle_clarity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_tough_skin__loil_",
+      "name": "Tough Skin",
+      "path": "resources/feat_tough_skin_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "fleshforged_conformer__loil_",
+      "name": "Fleshforged Conformer",
+      "path": "resources/monster_fleshforged_conformer_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "untwisting_iron_pillar__loil_",
+      "name": "Untwisting Iron Pillar",
+      "path": "resources/spell_untwisting_iron_pillar_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_embodied_legionary_subjectivity__loil_",
+      "name": "Embodied Legionary Subjectivity",
+      "path": "resources/feat_embodied_legionary_subjectivity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pirouette__loil_",
+      "name": "Pirouette",
+      "path": "resources/feat_pirouette_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "shieldmarshal__loil_",
+      "name": "Shieldmarshal",
+      "path": "resources/archetype_shieldmarshal_loil.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_unfettering_prankster__loil_",
+      "name": "Unfettering Prankster",
+      "path": "resources/feat_unfettering_prankster_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_embodied_dreadnought_subjectivity__loil_",
+      "name": "Embodied Dreadnought Subjectivity",
+      "path": "resources/feat_embodied_dreadnought_subjectivity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "alkenstar_ice_wine__loil_",
+      "name": "Alkenstar Ice Wine",
+      "path": "resources/item_alkenstar_ice_wine_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.031226+00:00"
+    },
+    {
+      "id": "feat_greenwatch_veteran__loil_",
+      "name": "Greenwatch Veteran",
+      "path": "resources/feat_greenwatch_veteran_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_endless_memories__loil_",
+      "name": "Endless Memories",
+      "path": "resources/feat_endless_memories_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unseen_passage__loil_",
+      "name": "Unseen Passage",
+      "path": "resources/feat_unseen_passage_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "titan_nagaji__loil_",
+      "name": "Titan Nagaji",
+      "path": "resources/heritage_titan_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_vishkanya_lore__loil_",
+      "name": "Vishkanya Lore",
+      "path": "resources/feat_vishkanya_lore_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_disruptive_stare__loil_",
+      "name": "Disruptive Stare",
+      "path": "resources/feat_disruptive_stare_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_perfect_resistance__loil_",
+      "name": "Perfect Resistance",
+      "path": "resources/feat_perfect_resistance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kasesh__loil_",
+      "name": "Kasesh",
+      "path": "resources/monster_kasesh_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "keen_venom_vishkanya__loil_",
+      "name": "Keen-Venom Vishkanya",
+      "path": "resources/heritage_keen_venom_vishkanya_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_fortified_mind__loil_",
+      "name": "Fortified Mind",
+      "path": "resources/feat_fortified_mind_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grand_dance__loil_",
+      "name": "Grand Dance",
+      "path": "resources/feat_grand_dance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ghoran_lore__loil_",
+      "name": "Ghoran Lore",
+      "path": "resources/feat_ghoran_lore_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_sudden_mindfulness__loil_",
+      "name": "Sudden Mindfulness",
+      "path": "resources/feat_sudden_mindfulness_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cube_of_force__loil_",
+      "name": "Cube of Force",
+      "path": "resources/item_cube_of_force_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.032777+00:00"
+    },
+    {
+      "id": "feat_fey_tracker__loil_",
+      "name": "Fey Tracker",
+      "path": "resources/feat_fey_tracker_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vicious_venom__loil_",
+      "name": "Vicious Venom",
+      "path": "resources/feat_vicious_venom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_defiled_costa__loil_",
+      "name": "Greater Defiled Costa",
+      "path": "resources/item_greater_defiled_costa_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.033545+00:00"
+    },
+    {
+      "id": "feat_perfect_ki_expert__loil_",
+      "name": "Perfect Ki Expert",
+      "path": "resources/feat_perfect_ki_expert_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thorn_whip__loil_",
+      "name": "Thorn whip",
+      "path": "resources/weapon_thorn_whip_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "moderate_unsullied_blood__loil_",
+      "name": "Moderate Unsullied Blood",
+      "path": "resources/item_moderate_unsullied_blood_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.040720+00:00"
+    },
+    {
+      "id": "venomshield_nagaji__loil_",
+      "name": "Venomshield Nagaji",
+      "path": "resources/heritage_venomshield_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_fey_influence__loil_",
+      "name": "Fey Influence",
+      "path": "resources/feat_fey_influence_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unblinking_flame_ignition__loil_",
+      "name": "Unblinking Flame Ignition",
+      "path": "resources/spell_unblinking_flame_ignition_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "pocket_watch__loil_",
+      "name": "Pocket Watch",
+      "path": "resources/item_pocket_watch_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.038530+00:00"
+    },
+    {
+      "id": "feat_idol_threat__loil_",
+      "name": "Idol Threat",
+      "path": "resources/feat_idol_threat_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_molten_wit__loil_",
+      "name": "Molten Wit",
+      "path": "resources/feat_molten_wit_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_fey_transcendence__loil_",
+      "name": "Fey Transcendence",
+      "path": "resources/feat_fey_transcendence_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_puncturing_horn__loil_",
+      "name": "Puncturing Horn",
+      "path": "resources/feat_puncturing_horn_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mutant_gnoll_hulk__loil_",
+      "name": "Mutant Gnoll Hulk",
+      "path": "resources/monster_mutant_gnoll_hulk_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_vanara_lore__loil_",
+      "name": "Vanara Lore",
+      "path": "resources/feat_vanara_lore_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vengeful_arm__loil_",
+      "name": "Vengeful Arm",
+      "path": "resources/item_vengeful_arm_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.041553+00:00"
+    },
+    {
+      "id": "feat_open_mind__loil_",
+      "name": "Open Mind",
+      "path": "resources/feat_open_mind_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "oozepick__loil_",
+      "name": "Oozepick",
+      "path": "resources/item_oozepick_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.037100+00:00"
+    },
+    {
+      "id": "feat_greenwatch_initiate__loil_",
+      "name": "Greenwatch Initiate",
+      "path": "resources/feat_greenwatch_initiate_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_hypnotic_lure__loil_",
+      "name": "Hypnotic Lure",
+      "path": "resources/feat_hypnotic_lure_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "trogloshi__loil_",
+      "name": "Trogloshi",
+      "path": "resources/heritage_trogloshi_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_counterclockwork_focus__loil_",
+      "name": "Counterclockwork Focus",
+      "path": "resources/feat_counterclockwork_focus_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cross_the_final_horizon__loil_",
+      "name": "Cross the Final Horizon",
+      "path": "resources/feat_cross_the_final_horizon_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_speak_with_flowers__loil_",
+      "name": "Speak with Flowers",
+      "path": "resources/feat_speak_with_flowers_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mental_sustenance__loil_",
+      "name": "Mental Sustenance",
+      "path": "resources/feat_mental_sustenance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_serpentcoil_slam__loil_",
+      "name": "Serpentcoil Slam",
+      "path": "resources/feat_serpentcoil_slam_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unblinking_flame_emblem__loil_",
+      "name": "Unblinking Flame Emblem",
+      "path": "resources/spell_unblinking_flame_emblem_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_viper_strike__loil_",
+      "name": "Viper Strike",
+      "path": "resources/feat_viper_strike_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unbound_freedom__loil_",
+      "name": "Unbound Freedom",
+      "path": "resources/feat_unbound_freedom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_goo_grenade__loil_",
+      "name": "Greater Goo Grenade",
+      "path": "resources/item_greater_goo_grenade_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.035259+00:00"
+    },
+    {
+      "id": "feat_reimagine__loil_",
+      "name": "Reimagine",
+      "path": "resources/feat_reimagine_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pit_of_snakes__loil_",
+      "name": "Pit of Snakes",
+      "path": "resources/feat_pit_of_snakes_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_flexible_form__loil_",
+      "name": "Flexible Form",
+      "path": "resources/feat_flexible_form_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stronger_debilitating_venom__loil_",
+      "name": "Stronger Debilitating Venom",
+      "path": "resources/feat_stronger_debilitating_venom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bandaagee_vanara__loil_",
+      "name": "Bandaagee Vanara",
+      "path": "resources/heritage_bandaagee_vanara_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "condensed_mana__loil_",
+      "name": "Condensed Mana",
+      "path": "resources/item_condensed_mana_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.032122+00:00"
+    },
+    {
+      "id": "feat_native_waters__loil_",
+      "name": "Native Waters",
+      "path": "resources/feat_native_waters_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_alluring_performance__loil_",
+      "name": "Alluring Performance",
+      "path": "resources/feat_alluring_performance_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_wind_pillow__loil_",
+      "name": "Wind Pillow",
+      "path": "resources/feat_wind_pillow_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_skilled_climber__loil_",
+      "name": "Skilled Climber",
+      "path": "resources/feat_skilled_climber_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "loil",
+      "name": "source_loil",
+      "path": "resources/source_source_loil.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_moderate_enhance_venom__loil_",
+      "name": "Moderate Enhance Venom",
+      "path": "resources/feat_moderate_enhance_venom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "venomed_tongue__loil_",
+      "name": "Venomed Tongue",
+      "path": "resources/item_venomed_tongue_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.041813+00:00"
+    },
+    {
+      "id": "whipfang_nagaji__loil_",
+      "name": "Whipfang Nagaji",
+      "path": "resources/heritage_whipfang_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_cleansing_light__loil_",
+      "name": "Cleansing Light",
+      "path": "resources/feat_cleansing_light_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "speaking_sky__loil_",
+      "name": "Speaking Sky",
+      "path": "resources/spell_speaking_sky_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_noble_resolve__loil_",
+      "name": "Noble Resolve",
+      "path": "resources/feat_noble_resolve_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "prismatic_vishkanya__loil_",
+      "name": "Prismatic Vishkanya",
+      "path": "resources/heritage_prismatic_vishkanya_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "scalekeeper_vishkanya__loil_",
+      "name": "Scalekeeper Vishkanya",
+      "path": "resources/heritage_scalekeeper_vishkanya_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "triggerbrand__loil_",
+      "name": "Triggerbrand",
+      "path": "resources/weapon_triggerbrand_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "clockwork_cannoneer__loil_",
+      "name": "Clockwork Cannoneer",
+      "path": "resources/monster_clockwork_cannoneer_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_debilitating_venom__loil_",
+      "name": "Debilitating Venom",
+      "path": "resources/feat_debilitating_venom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "plated_duster__loil_",
+      "name": "Plated Duster",
+      "path": "resources/armor_plated_duster_loil.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "athamasi__loil_",
+      "name": "Athamasi",
+      "path": "resources/heritage_athamasi_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_whitecape__loil_",
+      "name": "Whitecape",
+      "path": "resources/feat_whitecape_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_tail_snatch__loil_",
+      "name": "Tail Snatch",
+      "path": "resources/feat_tail_snatch_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ghoran_s_wrath__loil_",
+      "name": "Ghoran's Wrath",
+      "path": "resources/feat_ghoran_s_wrath_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_equitable_defense__loil_",
+      "name": "Equitable Defense",
+      "path": "resources/feat_equitable_defense_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_triggerbrand_salvo__loil_",
+      "name": "Triggerbrand Salvo",
+      "path": "resources/feat_triggerbrand_salvo_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_nagaji_spell_mysteries__loil_",
+      "name": "Nagaji Spell Mysteries",
+      "path": "resources/feat_nagaji_spell_mysteries_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lethoci__loil_",
+      "name": "Lethoci",
+      "path": "resources/heritage_lethoci_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "donchak__loil_",
+      "name": "Donchak",
+      "path": "resources/weapon_donchak_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "wrenchgear__loil_",
+      "name": "Wrenchgear",
+      "path": "resources/item_wrenchgear_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.042547+00:00"
+    },
+    {
+      "id": "feat_ghoran_weapon_practice__loil_",
+      "name": "Ghoran Weapon Practice",
+      "path": "resources/feat_ghoran_weapon_practice_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unfolding_wind_buffet__loil_",
+      "name": "Unfolding Wind Buffet",
+      "path": "resources/spell_unfolding_wind_buffet_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_transcendent_realization__loil_",
+      "name": "Transcendent Realization",
+      "path": "resources/feat_transcendent_realization_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_violent_vines__loil_",
+      "name": "Violent Vines",
+      "path": "resources/feat_violent_vines_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "moderate_goo_grenade__loil_",
+      "name": "Moderate Goo Grenade",
+      "path": "resources/item_moderate_goo_grenade_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.034892+00:00"
+    },
+    {
+      "id": "strong_oak__loil_",
+      "name": "Strong Oak",
+      "path": "resources/heritage_strong_oak_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "kris__loil_",
+      "name": "Kris",
+      "path": "resources/weapon_kris_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_towering_presence__loil_",
+      "name": "Towering Presence",
+      "path": "resources/feat_towering_presence_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "silent_heart__loil_",
+      "name": "Silent Heart",
+      "path": "resources/item_silent_heart_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.038832+00:00"
+    },
+    {
+      "id": "aakriti__loil_",
+      "name": "Aakriti",
+      "path": "resources/deity_aakriti_loil.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_perfect_ki_exemplar__loil_",
+      "name": "Perfect Ki Exemplar",
+      "path": "resources/feat_perfect_ki_exemplar_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unlock_secret__loil_",
+      "name": "Unlock Secret",
+      "path": "resources/feat_unlock_secret_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_venom_purge__loil_",
+      "name": "Venom Purge",
+      "path": "resources/feat_venom_purge_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_defy_fey__loil_",
+      "name": "Defy Fey",
+      "path": "resources/feat_defy_fey_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sunflower_censer__loil_",
+      "name": "Sunflower Censer",
+      "path": "resources/item_sunflower_censer_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.039125+00:00"
+    },
+    {
+      "id": "feat_rakshasa_ravaged__loil_",
+      "name": "Rakshasa Ravaged",
+      "path": "resources/feat_rakshasa_ravaged_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_bend_space__loil_",
+      "name": "Bend Space",
+      "path": "resources/feat_bend_space_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_venom_spit__loil_",
+      "name": "Venom Spit",
+      "path": "resources/feat_venom_spit_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ragdya_s_revelry__loil_",
+      "name": "Ragdya's Revelry",
+      "path": "resources/feat_ragdya_s_revelry_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_water_nagaji__loil_",
+      "name": "Water Nagaji",
+      "path": "resources/feat_water_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kashrishi__loil_",
+      "name": "Kashrishi",
+      "path": "resources/ancestry_kashrishi_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "wajaghand_vanara__loil_",
+      "name": "Wajaghand Vanara",
+      "path": "resources/heritage_wajaghand_vanara_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "gunpowder_ooze__loil_",
+      "name": "Gunpowder Ooze",
+      "path": "resources/monster_gunpowder_ooze_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_greater_enhance_venom__loil_",
+      "name": "Greater Enhance Venom",
+      "path": "resources/feat_greater_enhance_venom_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_perfect_ki_grandmaster__loil_",
+      "name": "Perfect Ki Grandmaster",
+      "path": "resources/feat_perfect_ki_grandmaster_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ratajin_mastermind__loil_",
+      "name": "Ratajin Mastermind",
+      "path": "resources/monster_ratajin_mastermind_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "vishkanya__loil_",
+      "name": "Vishkanya",
+      "path": "resources/ancestry_vishkanya_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "unblinking_flame_aura__loil_",
+      "name": "Unblinking Flame Aura",
+      "path": "resources/spell_unblinking_flame_aura_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "surgewise_fleshwarp__loil_",
+      "name": "Surgewise Fleshwarp",
+      "path": "resources/heritage_surgewise_fleshwarp_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "ugvashi__loil_",
+      "name": "Ugvashi",
+      "path": "resources/monster_ugvashi_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "feat_flower_magic__loil_",
+      "name": "Flower Magic",
+      "path": "resources/feat_flower_magic_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "zulfikar__loil_",
+      "name": "Zulfikar",
+      "path": "resources/weapon_zulfikar_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_jalmeri_heavenseeker_dedication__loil_",
+      "name": "Jalmeri Heavenseeker Dedication",
+      "path": "resources/feat_jalmeri_heavenseeker_dedication_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_oozepick__loil_",
+      "name": "Greater Oozepick",
+      "path": "resources/item_greater_oozepick_loil.rpg",
+      "updated_at": "2026-04-20T18:19:34.037362+00:00"
+    },
+    {
+      "id": "nagaji__loil_",
+      "name": "Nagaji",
+      "path": "resources/ancestry_nagaji_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_vishkanya_weapon_familiarity__loil_",
+      "name": "Vishkanya Weapon Familiarity",
+      "path": "resources/feat_vishkanya_weapon_familiarity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "discarded_fleshwarp__loil_",
+      "name": "Discarded Fleshwarp",
+      "path": "resources/heritage_discarded_fleshwarp_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "broadspear__loil_",
+      "name": "Broadspear",
+      "path": "resources/weapon_broadspear_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "stone_sister__loil_",
+      "name": "Stone Sister",
+      "path": "resources/monster_stone_sister_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "summon_ancient_fleshforged__loil_",
+      "name": "Summon Ancient Fleshforged",
+      "path": "resources/spell_summon_ancient_fleshforged_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_nagaji_spell_familiarity__loil_",
+      "name": "Nagaji Spell Familiarity",
+      "path": "resources/feat_nagaji_spell_familiarity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unbreaking_wave_vapor__loil_",
+      "name": "Unbreaking Wave Vapor",
+      "path": "resources/spell_unbreaking_wave_vapor_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_fey_ascension__loil_",
+      "name": "Fey Ascension",
+      "path": "resources/feat_fey_ascension_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_alabaster_eyes__loil_",
+      "name": "Alabaster Eyes",
+      "path": "resources/feat_alabaster_eyes_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unfolding_wind_crash__loil_",
+      "name": "Unfolding Wind Crash",
+      "path": "resources/spell_unfolding_wind_crash_loil.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_serpent_s_tongue__loil_",
+      "name": "Serpent's Tongue",
+      "path": "resources/feat_serpent_s_tongue_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thorned_rose__loil_",
+      "name": "Thorned Rose",
+      "path": "resources/heritage_thorned_rose_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_ghoran_weapon_familiarity__loil_",
+      "name": "Ghoran Weapon Familiarity",
+      "path": "resources/feat_ghoran_weapon_familiarity_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_skyseeker__loil_",
+      "name": "Skyseeker",
+      "path": "resources/feat_skyseeker_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_guarded_thoughts__loil_",
+      "name": "Guarded Thoughts",
+      "path": "resources/feat_guarded_thoughts_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_reveal_hidden_self__loil_",
+      "name": "Reveal Hidden Self",
+      "path": "resources/feat_reveal_hidden_self_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ghoran__loil_",
+      "name": "Ghoran",
+      "path": "resources/ancestry_ghoran_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_nagaji_lore__loil_",
+      "name": "Nagaji Lore",
+      "path": "resources/feat_nagaji_lore_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "benthic_reaver__loil_",
+      "name": "Benthic Reaver",
+      "path": "resources/monster_benthic_reaver_loil.rpg",
+      "updated_at": "2026-04-15T14:13:06.633415"
+    },
+    {
+      "id": "dandpatta__loil_",
+      "name": "Dandpatta",
+      "path": "resources/weapon_dandpatta_loil.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "nascent__loil_",
+      "name": "Nascent",
+      "path": "resources/heritage_nascent_loil.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_dangle__loil_",
+      "name": "Dangle",
+      "path": "resources/feat_dangle_loil.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-loil",
+    "title": "PF2e Source: Lost Omens: Impossible Lands",
+    "description": "PF2e content pack for source Lost Omens: Impossible Lands.",
+    "sources": [
+      "loil"
+    ]
+  },
+  "counts": {
+    "resource_instances": 257,
+    "source_instances": 1
+  }
+}
